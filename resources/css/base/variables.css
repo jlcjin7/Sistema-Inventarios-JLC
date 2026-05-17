@@ -1,0 +1,21 @@
+:root {
+    /* Colors */
+    --primary-color: #064e3b;
+    --primary-light: #065f46;
+    --primary-dark: #022c22;
+    --accent-color: #10b981;
+    --text-main: #1f2937;
+    --text-muted: #4b5563;
+    --white: #ffffff;
+    --bg-light: #f9fafb;
+    --bg-dashboard: #f3f4f6;
+    --border-color: #e5e7eb;
+    
+    /* Dashboard specific */
+    --sidebar-bg: #064e3b;
+    --sidebar-hover: rgba(255, 255, 255, 0.1);
+    --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    
+    /* Misc */
+    --transition: all 0.3s ease;
+}

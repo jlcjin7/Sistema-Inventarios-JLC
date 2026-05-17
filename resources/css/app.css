@@ -1,0 +1,21 @@
+@import './base/variables.css';
+@import './base/reset.css';
+@import './base/typography.css';
+
+/* Components */
+@import './components/buttons.css';
+@import './components/cards.css';
+@import './components/forms.css';
+@import './components/tables.css';
+
+/* Layouts */
+@import './layouts/navigation.css';
+@import './layouts/sidebar.css';
+@import './layouts/dashboard-header.css';
+@import './layouts/footer.css';
+
+/* Pages will be loaded via @vite or @push if specific, 
+   but for now we include them in the bundle for simplicity if they are not too heavy */
+@import './pages/home.css';
+@import './pages/dashboard.css';
+@import './pages/login.css';

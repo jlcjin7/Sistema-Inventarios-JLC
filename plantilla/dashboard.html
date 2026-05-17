@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - LabInventory</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <i class="fas fa-desktop"></i>
+                <div class="logo-text">
+                    <span class="main-logo">LabInventory</span>
+                    <span class="sub-logo">Sistema de Inventarios</span>
+                </div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div class="nav-item active">
+                <a href="#"><i class="fas fa-th-large"></i> Dashboard</a>
+            </div>
+
+            <div class="nav-section">
+                <span>INVENTARIO</span>
+                <div class="nav-item"><a href="#"><i class="fas fa-laptop"></i> Equipos</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-tags"></i> Categorías</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-map-marker-alt"></i> Ubicaciones</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-bookmark"></i> Marcas</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-barcode"></i> Modelos</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-toggle-on"></i> Estados</a></div>
+            </div>
+
+            <div class="nav-section">
+                <span>MANTENIMIENTO</span>
+                <div class="nav-item"><a href="#"><i class="fas fa-tools"></i> Mantenimientos</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-history"></i> Historial</a></div>
+            </div>
+
+            <div class="nav-section">
+                <span>REPORTES</span>
+                <div class="nav-item"><a href="#"><i class="fas fa-chart-bar"></i> Reportes</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-file-export"></i> Exportaciones</a></div>
+            </div>
+
+            <div class="nav-section">
+                <span>ADMINISTRACIÓN</span>
+                <div class="nav-item"><a href="#"><i class="fas fa-user-friends"></i> Usuarios</a></div>
+                <div class="nav-item"><a href="#"><i class="fas fa-cog"></i> Configuración</a></div>
+            </div>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="nav-item logout">
+                <a href="#"><i class="fas fa-sign-out-alt"></i> Cerrar sesión</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Top Header -->
+        <header class="top-header">
+            <div class="header-left">
+                <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Buscar equipo, código, serie, ubicación...">
+                </div>
+            </div>
+            <div class="header-right">
+                <div class="notifications">
+                    <i class="far fa-bell"></i>
+                    <span class="badge">3</span>
+                </div>
+                <div class="user-profile">
+                    <div class="user-info">
+                        <span class="user-name">Administrador</span>
+                        <span class="user-role">Administrador</span>
+                    </div>
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="content">
+            <div class="content-header">
+                <div class="title-area">
+                    <h1>Dashboard</h1>
+                    <p>Resumen general del laboratorio</p>
+                </div>
+                <button class="btn-primary">
+                    <i class="fas fa-plus"></i> Registrar nuevo equipo
+                </button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <span class="stat-label">Equipos totales</span>
+                        <h2 class="stat-value">128</h2>
+                        <span class="stat-desc">Todos los equipos registrados</span>
+                    </div>
+                    <div class="stat-icon icon-blue">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <span class="stat-label">En uso</span>
+                        <h2 class="stat-value">98</h2>
+                        <span class="stat-desc">76.6% del total</span>
+                    </div>
+                    <div class="stat-icon icon-green">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <span class="stat-label">Disponibles</span>
+                        <h2 class="stat-value">22</h2>
+                        <span class="stat-desc">17.2% del total</span>
+                    </div>
+                    <div class="stat-icon icon-teal">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-info">
+                        <span class="stat-label">En mantenimiento</span>
+                        <h2 class="stat-value">8</h2>
+                        <span class="stat-desc">6.2% del total</span>
+                    </div>
+                    <div class="stat-icon icon-yellow">
+                        <i class="fas fa-wrench"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts and Maintenance -->
+            <div class="dashboard-grid">
+                <!-- Donut Chart Card -->
+                <div class="card chart-card">
+                    <h3>Resumen por estado</h3>
+                    <div class="chart-container">
+                        <div class="donut-chart-placeholder">
+                            <!-- In a real app, use Chart.js or similar -->
+                            <div class="donut-center">
+                                <strong>128</strong>
+                                <span>Total</span>
+                            </div>
+                        </div>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <span class="dot en-uso"></span>
+                                <span>En uso</span>
+                                <span class="val">98 (76.6%)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="dot disponible"></span>
+                                <span>Disponibles</span>
+                                <span class="val">22 (17.2%)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="dot mantenimiento"></span>
+                                <span>En mantenimiento</span>
+                                <span class="val">8 (6.2%)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="dot fuera"></span>
+                                <span>Fuera de servicio</span>
+                                <span class="val">0 (0%)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bar Chart Card -->
+                <div class="card chart-card">
+                    <h3>Equipos por categoría</h3>
+                    <div class="bar-chart-list">
+                        <div class="bar-item">
+                            <span class="bar-label">Computadoras</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 75%;"></div></div>
+                            <span class="bar-value">75</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Monitores</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 45%;"></div></div>
+                            <span class="bar-value">22</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Teclados</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 30%;"></div></div>
+                            <span class="bar-value">15</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Mouse</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 25%;"></div></div>
+                            <span class="bar-value">10</span>
+                        </div>
+                        <div class="bar-item">
+                            <span class="bar-label">Otros</span>
+                            <div class="bar-track"><div class="bar-fill" style="width: 15%;"></div></div>
+                            <span class="bar-value">6</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Maintenance List Card -->
+                <div class="card list-card">
+                    <div class="card-header">
+                        <h3>Mantenimientos próximos</h3>
+                        <a href="#" class="view-all">Ver todos</a>
+                    </div>
+                    <div class="maintenance-list">
+                        <div class="m-item">
+                            <div class="m-icon"><i class="fas fa-laptop"></i></div>
+                            <div class="m-info">
+                                <strong>PC-12</strong>
+                                <span>LAP-PC-012</span>
+                            </div>
+                            <div class="m-date">
+                                <span>15/05/2024</span>
+                                <span class="days text-red">En 5 días</span>
+                            </div>
+                        </div>
+                        <div class="m-item">
+                            <div class="m-icon"><i class="fas fa-laptop"></i></div>
+                            <div class="m-info">
+                                <strong>PC-07</strong>
+                                <span>LAB-PC-007</span>
+                            </div>
+                            <div class="m-date">
+                                <span>20/05/2024</span>
+                                <span class="days text-orange">En 10 días</span>
+                            </div>
+                        </div>
+                        <div class="m-item">
+                            <div class="m-icon"><i class="fas fa-laptop"></i></div>
+                            <div class="m-info">
+                                <strong>PC-03</strong>
+                                <span>LAB-PC-003</span>
+                            </div>
+                            <div class="m-date">
+                                <span>25/05/2024</span>
+                                <span class="days">En 15 días</span>
+                            </div>
+                        </div>
+                        <div class="m-item">
+                            <div class="m-icon"><i class="fas fa-laptop"></i></div>
+                            <div class="m-info">
+                                <strong>PC-21</strong>
+                                <span>LAB-PC-021</span>
+                            </div>
+                            <div class="m-date">
+                                <span>28/05/2024</span>
+                                <span class="days">En 18 días</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Table and Quick Actions row -->
+            <div class="dashboard-bottom-grid">
+                <!-- Recent Equipment Table -->
+                <div class="card table-card">
+                    <div class="card-header">
+                        <h3>Equipos recientes</h3>
+                        <a href="#" class="view-all">Ver todos</a>
+                    </div>
+                    <div class="table-responsive">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Código</th>
+                                    <th>Nombre</th>
+                                    <th>Categoría</th>
+                                    <th>Ubicación</th>
+                                    <th>Estado</th>
+                                    <th>Fecha de registro</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>LAB-PC-128</td>
+                                    <td>PC-128</td>
+                                    <td>Computadora</td>
+                                    <td>Lab 1</td>
+                                    <td><span class="badge badge-green">En uso</span></td>
+                                    <td>02/05/2024</td>
+                                    <td><i class="fas fa-ellipsis-v"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>LAB-MON-045</td>
+                                    <td>Monitor 45</td>
+                                    <td>Monitor</td>
+                                    <td>Lab 2</td>
+                                    <td><span class="badge badge-teal">Disponible</span></td>
+                                    <td>01/05/2024</td>
+                                    <td><i class="fas fa-ellipsis-v"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>LAB-PC-127</td>
+                                    <td>PC-127</td>
+                                    <td>Computadora</td>
+                                    <td>Lab 1</td>
+                                    <td><span class="badge badge-green">En uso</span></td>
+                                    <td>30/04/2024</td>
+                                    <td><i class="fas fa-ellipsis-v"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>LAB-TECL-022</td>
+                                    <td>Teclado 22</td>
+                                    <td>Teclado</td>
+                                    <td>Lab 3</td>
+                                    <td><span class="badge badge-teal">Disponible</span></td>
+                                    <td>29/04/2024</td>
+                                    <td><i class="fas fa-ellipsis-v"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>LAB-MOU-010</td>
+                                    <td>Mouse 10</td>
+                                    <td>Mouse</td>
+                                    <td>Lab 2</td>
+                                    <td><span class="badge badge-yellow">En mantenimiento</span></td>
+                                    <td>28/04/2024</td>
+                                    <td><i class="fas fa-ellipsis-v"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Quick Actions Grid -->
+                <div class="card actions-card">
+                    <h3>Accesos rápidos</h3>
+                    <div class="actions-grid">
+                        <div class="action-item">
+                            <i class="fas fa-plus-square"></i>
+                            <span>Registrar equipo</span>
+                        </div>
+                        <div class="action-item">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Generar reporte</span>
+                        </div>
+                        <div class="action-item">
+                            <i class="fas fa-download"></i>
+                            <span>Exportar datos</span>
+                        </div>
+                        <div class="action-item">
+                            <i class="fas fa-list-ul"></i>
+                            <span>Ver inventario</span>
+                        </div>
+                        <div class="action-item">
+                            <i class="fas fa-history"></i>
+                            <span>Historial de mantenimientos</span>
+                        </div>
+                        <div class="action-item">
+                            <i class="fas fa-users-cog"></i>
+                            <span>Gestionar usuarios</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="dashboard-footer">
+            <p>&copy; 2024 LabInventory. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
